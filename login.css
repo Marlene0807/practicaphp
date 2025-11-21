@@ -1,0 +1,100 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+  color: #35403A;
+  background-color: #BFBFB8;
+  font-size: 16px;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --Colorone: #BFBFB8;
+  --ColorTow: #A3A69C;
+  --ColorTree: #4D5950;
+  --colorFour: #35403A;
+  --ColorFive: #232625;
+  --pad: 5px;
+  --pad-sm: 10px;
+  --pad-md: 20px;
+  --pad-xl: 30px;
+  --m: 10px;
+  --m-sm: 20px;
+  --m-md: 30px;
+  --m-xl: 40px;
+  --fontZ-smal: 1vw;
+  --fontZ: 1vw;
+  --fontZ-sm: 1.5vw;
+  --fontZ-md: 2vw;
+  --fontZ-xl: 3vw;
+  --borderR: 5px;
+}
+
+
+body,html {
+margin: 0 ;
+padding: 0;
+width: 100%;
+height: 100%;
+background:var(--Colorone);
+}
+*{
+    color: var(--ColorFive);
+}
+input:not([type="file"]):not([type="button"]):not([type="radio"]):not([type="checkbox"]),
+textarea {
+  height: 42px;
+  padding: var(--pad);
+  background-color: var(--ColorTow);
+  border: solid 2px var(--ColorFive);
+  width: calc(100% - 2px);
+  position: relative;
+  font-size: var(--fontZ);
+  box-sizing: border-box;
+  z-index: 0;
+  border-radius: var(--borderR);
+  -webkit-border-radius: var(--borderR);
+  -moz-border-radius: var(--borderR);
+  -ms-border-radius: var(--borderR);
+  -o-border-radius: var(--borderR);
+  transition: border .4s;
+  -webkit-transition: border .4s;
+  -moz-transition: border .4s;
+  -ms-transition: border .4s;
+  -o-transition: border .4s;
+}
+
+.login_distribucion {
+    display: grid;
+    grid-template: 100vh / 3fr 4fr;
+}
+.Form-Login{
+    width: 100%;
+    height: 100%;
+    padding: var(--pad-xl);
+    box-sizing: border-box;
+}
+.Image-Login {
+    background: var(--Colorone);
+    background: linear-gradient(0deg,var(--ColorFive) 0%, var(--colorFour) 30%, var(--ColorTow)  100%);
+    width: 100%;
+    height: 100%;
+    grid-template:calc(100% - 60px) 60px / 100%;
+}
+.bocchi{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    flex-direction: column;
+    height: 100%;
+}
+.btnlogin {
+    padding: 5px 15px ;
+    background-color:#232625;
+    margin: 20px auto;
+  color: #BFBFB8; 
+  
+}
